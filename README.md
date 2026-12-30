@@ -1,14 +1,20 @@
-<div align="center">
-	<a href="https://mrjatinchauhan.github.io/tourindia/"><img src="./pictures/tour-india.jpg"></a>
-	<h4>A simple Tourism Website Portfolio which shows travel destinations across various part of Country. This theme is made using Bootstrap features several content sections, a responsive portfolio grid (tourist-places), window modals for each portfolio item, Blogs section and AboutUs Section</h4>
-</div>
+# Long Way South
 
-## [Live Preview](https://mrjatinchauhan.github.io/tourindia/)
-[![Tour India Preview](./pictures/welcoming-page.png)](https://mrjatinchauhan.github.io/tourindia/)
-[![Glimpse Preview](./pictures/parts-glimpse.png)](https://mrjatinchauhan.github.io/tourindia/)
+An India travel website where you walk through one arch after the other It works on phones and computers.
 
-## Wireframe
-![Tour India Wireframe](./pictures/wireframe-pc.png)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Usage
-After downloading, simply edit the HTML and CSS files included with the template in a code editor to make changes. These are the only files you need to worry about, you can ignore everything else! To preview the changes you make to the code, you can open the `index.html` file in your web browser.
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+tourindia by Jatin Chauhan, https://mrjatinchauhan.github.io/tourindia/ The page, styles and scripts were rewritten; the images come from the original.
